@@ -1,3 +1,5 @@
+<p align="center"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset=".github/banner/banner-phone-dark.svg"><source media="(max-width:600px)" srcset=".github/banner/banner-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset=".github/banner/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/banner/banner-light.svg"><img src=".github/banner/banner-dark.svg" width="100%" alt="SlopScan: Scans a site or repo and shows, line by line, why it feels generic."></picture></p>
+
 # SlopScan
 
 SlopScan is a command-line tool that scans a website, a GitHub repository,
