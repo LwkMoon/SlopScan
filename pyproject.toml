@@ -66,12 +66,12 @@ select = ["E", "F", "I", "B", "UP"]
 [tool.ruff.lint.per-file-ignores]
 # Typer relies on Optional[X] / function-call default args (typer.Option(...))
 # as its runtime CLI-parsing contract -- these are intentional, not bugs.
-"src/SlopScan/cli/app.py" = ["UP045", "B008", "E501"]
+"src/slopscan/cli/app.py" = ["UP045", "B008", "E501"]
 # Rule descriptions/why-it-matters/false-positive text are human-readable
 # prose, intentionally kept as single unwrapped strings for readability in
 # `SlopScan rules show` -- hard-wrapping them would hurt that, not help it.
-"src/SlopScan/rules/*.py" = ["E501"]
+"src/slopscan/rules/*.py" = ["E501"]
 # Test assertions with long, self-explanatory literal fixtures.
 "tests/*.py" = ["E501"]
 # Embedded CSS template string -- wrapping mid-declaration would hurt readability.
-"src/SlopScan/reports/html_report.py" = ["E501"]
+"src/slopscan/reports/html_report.py" = ["E501"]
