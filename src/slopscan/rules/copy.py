@@ -17,7 +17,7 @@ from slopscan.utils.textutils import STAT_CLAIM_RE, count_phrase_occurrences, vi
 
 
 def _load_phrase_db() -> dict:
-    with resources.files("slopscan.rules.data").joinpath("generic_phrases.json").open(
+    with resources.files("slopscan.rules").joinpath("data/generic_phrases.json").open(
         "r", encoding="utf-8"
     ) as fh:
         return json.load(fh)
